@@ -1,0 +1,157 @@
+/* Paleta de Colores:
+   Azul Mar: #0077b6
+   Arena: #f4f1de
+   Coral: #e76f51
+   Blanco: #ffffff 
+*/
+
+:root {
+    --mar: #0077b6;
+    --arena: #f4f1de;
+    --coral: #e76f51;
+    --texto: #264653;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: var(--texto);
+    background-color: #fcfcfc;
+}
+
+/* --- Navegación --- */
+nav {
+    background-color: var(--mar);
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--arena);
+}
+
+/* --- Hero Section (Inicio) --- */
+.hero {
+    /* Mantenemos tu gradiente e imagen original */
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), 
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1350&q=80');
+    
+    background-size: cover;
+    background-position: center;
+
+    /* --- CAMBIOS CLAVE AQUÍ --- */
+    background-attachment: fixed; /* Esto hace que la imagen se quede quieta al bajar */
+    height: 80vh;                 /* Cambiamos 400px por el 80% del alto de la pantalla */
+    /* -------------------------- */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+    font-size: 3.5rem; /* Un poco más grande para el impacto */
+}
+
+/* --- Secciones Generales --- */
+section {
+    padding: 40px 10% ;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* --- Tarjetas (Habitaciones/Servicios) --- */
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    border-bottom: 4px solid var(--mar);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+/* --- Botones --- */
+.btn {
+    background-color: var(--coral);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #d45d40;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--texto);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+body {
+    font-family: 'Poppins', sans-serif; /* Texto normal */
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif; /* Títulos elegantes */
+    letter-spacing: 1px;
+}
+/* Contenedor de la imagen en la tarjeta */
+.card-img-container {
+    overflow: hidden; /* Importante para que la imagen no se salga al crecer */
+    height: 250px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease; /* Movimiento suave */
+}
+
+/* El efecto al pasar el mouse */
+.card:hover img {
+    transform: scale(1.1); /* Crece un 10% */
+}
