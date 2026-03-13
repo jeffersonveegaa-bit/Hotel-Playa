@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Paraíso Azul</title>
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <h1>Hotel Paraíso Azul</h1>
+</header>
+
+<nav>
+    <div class="nav-links">
+        <a href="../index.html">Inicio</a> |
+        <a href="servicios.html">Servicios</a> |
+        <a href="habitaciones.html">Habitaciones</a> |
+        <a href="contacto.html">Contacto</a> |
+        <a href="ubicacion.html">Ubicación</a>
+    </div>
+</nav>
+
+<div id="auth-corner">
+    <span id="user-label"></span>
+    <button id="btn-login" onclick="abrirLogin()">Iniciar Sesión</button>
+    <button id="btn-logout" onclick="Auth.logout()">Cerrar Sesión</button>
+</div>
+
+<!-- MODAL LOGIN -->
+<div id="modal-login">
+  <div class="modal-box">
+    <button class="modal-close" onclick="cerrarLogin()">✕</button>
+    <h2>Hotel Paraíso Azul</h2>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="login">Iniciar Sesión</button>
+      <button class="tab-btn" data-tab="reg">Registrarse</button>
+    </div>
+    <div id="tab-login" class="tab-panel active">
+      <form id="form-login">
+        <input id="l-email" type="email" placeholder="Correo" required>
+        <input id="l-pass"  type="password" placeholder="Contraseña" required>
+        <p id="login-error" class="error-msg"></p>
+        <button type="submit" class="btn">Entrar</button>
+      </form>
+    </div>
+    <div id="tab-reg" class="tab-panel">
+      <form id="form-reg">
+        <input id="r-nombre" type="text"     placeholder="Nombre" required>
+        <input id="r-email"  type="email"    placeholder="Correo" required>
+        <input id="r-pass"   type="password" placeholder="Contraseña" required>
+        <p id="reg-error" class="error-msg"></p>
+        <button type="submit" class="btn">Crear cuenta</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<main>
+    <section>
+        <h2>Nuestra Ubicación</h2>
+        <p>Encuentranos en Playa Matapalo, Puntarenas, Costa Rica.</p>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3930.5!2d-85.861561!3d10.366451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTDCsDIxJzU5LjIiTiA4NcKwNTEnNDEuNiJX!5e0!3m2!1ses!2scr!4v1699999999999!5m2!1ses!2scr"
+            width="100%"
+            height="480"
+            style="border:0; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15);"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Hotel Paraíso Azul</p>
+</footer>
+
+<script src="../modelo/users.js"></script>
+<script src="../controlador/logica.js"></script>
+</body>
+</html>

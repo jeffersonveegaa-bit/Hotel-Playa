@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Hotel Paraíso Azul</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="hero">
+    <div class="hero-content">
+        <button class="btn">Check-in Online</button>
+
+        <h1>Bienvenidos a Paradise Hotel</h1>
+        <p>El lujo se encuentra con el océano</p>
+
+        <a href="vista/habitaciones.html" class="btn">Explorar Habitaciones</a>
+    </div>
+</header>
+
+<nav>
+    <div class="nav-links">
+        <a href="index.html">Inicio</a> |
+        <a href="vista/servicios.html">Servicios</a> |
+        <a href="vista/habitaciones.html">Habitaciones</a> |
+        <a href="vista/contacto.html">Contacto</a> |
+        <a href="vista/ubicacion.html">Ubicación</a>
+    </div>
+</nav>
+
+<div id="auth-corner">
+    <span id="user-label"></span>
+    <button id="btn-login" onclick="abrirLogin()">Iniciar Sesión</button>
+    <button id="btn-logout" onclick="Auth.logout()">Cerrar Sesión</button>
+</div>
+
+<!-- MODAL LOGIN -->
+<div id="modal-login">
+  <div class="modal-box">
+    <button class="modal-close" onclick="cerrarLogin()">✕</button>
+    <h2>Hotel Paraíso Azul</h2>
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="login">Iniciar Sesión</button>
+      <button class="tab-btn" data-tab="reg">Registrarse</button>
+    </div>
+    <div id="tab-login" class="tab-panel active">
+      <form id="form-login">
+        <input id="l-email" type="email" placeholder="Correo" required>
+        <input id="l-pass"  type="password" placeholder="Contraseña" required>
+        <p id="login-error" class="error-msg"></p>
+        <button type="submit" class="btn">Entrar</button>
+      </form>
+    </div>
+    <div id="tab-reg" class="tab-panel">
+      <form id="form-reg">
+        <input id="r-nombre" type="text"     placeholder="Nombre" required>
+        <input id="r-email"  type="email"    placeholder="Correo" required>
+        <input id="r-pass"   type="password" placeholder="Contraseña" required>
+        <p id="reg-error" class="error-msg"></p>
+        <button type="submit" class="btn">Crear cuenta</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<section>
+    <h2>Bienvenidos</h2>
+    <p>Disfruta de una experiencia única frente al mar.</p>
+</section>
+
+<section>
+    <details>
+        <summary style="cursor:pointer; font-weight:bold; color:#000;">
+            Leer más / Información del Hotel
+        </summary>
+
+        <div class="content-toggle">
+
+            <p><strong>¡Recientemente reformado!</strong></p>
+
+            <p>
+            Ubicado en la espectacular <strong>Playa Matapalo</strong>, el 
+            <strong>Hotel Paraíso Azul</strong> es un resort 
+            <strong>Todo Incluido 24h</strong> que combina 
+            <strong>naturaleza, confort y entretenimiento</strong> 
+            en un entorno privilegiado frente al Pacífico costarricense.
+            </p>
+
+            <p>
+            Con <strong>acceso directo a la playa</strong>, este hotel te invita 
+            a disfrutar de una <strong>experiencia única</strong> rodeado de paisajes 
+            tropicales, con <strong>6 piscinas</strong>, el parque acuático 
+            <strong>Splash Water World</strong> y una completa zona 
+            <strong>wellness</strong>.
+            </p>
+
+            <p>
+            Su oferta gastronómica incluye 
+            <strong>7 restaurantes</strong> y 
+            <strong>8 bares</strong> repartidos por todo el complejo.
+            </p>
+
+            <h3>INFORMACIÓN IMPORTANTE</h3>
+
+            <p>
+            <strong>Políticas sobre estudiantes (Spring Breaker).</strong> 
+            Los grupos de estudiantes/Spring Breakers (mayores de 21 años) 
+            solo son admitidos en hoteles específicos bajo petición previa. 
+            El hotel se reserva el derecho de admisión y puede solicitar 
+            documento oficial para su identificación.
+            </p>
+
+        </div>
+    </details>
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Hotel Paraíso Azul</p>
+</footer>
+
+<script src="modelo/users.js"></script>
+<script src="controlador/logica.js"></script>
+</body>
+</html>
