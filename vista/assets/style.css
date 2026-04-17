@@ -110,6 +110,62 @@ section {
 .card-content {
     padding: 15px;
 }
+.card-img-container {
+    position: relative;
+    overflow: hidden;
+    height: 250px;
+}
+
+/* Etiqueta de "Popular" o "Todo Incluido" */
+.badge-service {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: var(--coral);
+    color: rgb(249, 249, 249);
+    padding: 5px 12px;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    z-index: 2;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    margin: 0 0 10px 0;
+    color: var(--mar);
+    font-family: 'Playfair Display', serif;
+}
+
+/* Línea decorativa debajo del título */
+.card-content::after {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 2px;
+    background: var(--coral);
+    margin-bottom: 15px;
+}
+
+.card-features {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Botón que ocupa todo el ancho */
+.card .btn {
+    display: block;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
 
 
 .btn {
@@ -126,6 +182,128 @@ section {
 
 .btn:hover {
     background-color: #d45d40;
+}
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-width: 900px;
+    margin: 20px auto;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.contact-info {
+    flex: 1;
+    min-width: 250px;
+    text-align: left;
+}
+
+.contact-info h2 {
+    color: var(--arena);
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: white;
+    font-size: 1.1rem;
+    margin: 5px 0;
+}
+
+.contact-form {
+    flex: 1.2;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input, 
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.9);
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+.contact-form .btn {
+    width: 100%;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.location-container {
+    display: flex;
+    flex-wrap: wrap; /* Para que en celular se ponga uno abajo del otro */
+    background: white;
+    border-radius: 20px;
+    overflow: hidden; 
+    box-shadow: 0 15px 45px rgba(0,0,0,0.1);
+    max-width: 1100px;
+    margin: 40px auto;
+    border: 1px solid #eee;
+}
+
+.location-text {
+    flex: 1;
+    padding: 40px;
+    background-color: var(--arena); /* Color crema de tu paleta */
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.location-text h2 {
+    color: var(--mar);
+    margin-bottom: 15px;
+}
+
+.location-map {
+    flex: 2;
+    min-width: 400px;
+    height: 500px;
+    background-color: #e5e3df; /* Color de carga */
+}
+
+/* Si usas un iframe de Google Maps, esto lo hace responsivo */
+.location-map iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.arrival-tips {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.arrival-tips h4 {
+    color: var(--texto);
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.arrival-tips ul {
+    list-style: none;
+    padding: 0;
+}
+
+.arrival-tips li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
 }
 
 /* --- Footer --- */

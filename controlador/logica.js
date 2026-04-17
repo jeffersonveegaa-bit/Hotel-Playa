@@ -59,7 +59,7 @@ function cerrarLogin() {
 function reservar(nombreHabitacion) {
     if (Auth.isLoggedIn()) {
         mostrarToast("¡" + nombreHabitacion + "!");
-        // Agregar la reservacion aqui 
+       
     } else {
         abrirLogin(nombreHabitacion);
     }
@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", function () {
             const pendiente = sessionStorage.getItem("reserva_pendiente");
             if (pendiente) {
                 sessionStorage.removeItem("reserva_pendiente");
-                mostrarToast("✅ ¡Reserva recibida para " + pendiente + "! Nos pondremos en contacto pronto.");
+                mostrarToast("¡Reserva recibida para " + pendiente + "! Nos pondremos en contacto pronto.");
             }
         } else {
             document.getElementById("login-error").textContent = r.msg;
